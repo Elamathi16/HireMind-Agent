@@ -1,0 +1,92 @@
+{
+  "resumes": [
+    {
+      "id": "doc-sample-se",
+      "name": "Alex_Rivera_Resume.pdf",
+      "size": "245 KB",
+      "category": "Software Engineering",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "System Design"
+      ],
+      "uploadedAt": "2026-07-01T10:00:00Z",
+      "extractedText": "ALEX RIVERA\nFull Stack Engineer\nEmail: alex@example.com\n\nSUMMARY\nPassionate full stack software engineer with 4+ years of experience building high-performance web applications using React, TypeScript, Node.js, and Cloud Infrastructure.\n\nEXPERIENCE\nSenior Developer @ CloudScale Inc (2024-Present)\n- Led migration of legacy monolithic system to a React-based microfrontend architecture.\n- Optimized API gateway performance, reducing response latency by 35%.\n- Mentored junior engineers and instituted code review standards.\n\nSoftware Engineer @ WebFlow Dynamics (2022-2024)\n- Designed and implemented interactive real-time dashboards with WebSockets.\n- Built robust RESTful APIs in Node.js/Express, supporting 50k+ daily active users.\n- Managed CI/CD pipelines using GitHub Actions.\n\nEDUCATION\nB.S. Computer Science - University of California, Berkeley (2018-2022)",
+      "chunks": [
+        "Alex Rivera, Full Stack Engineer, alex@example.com",
+        "Experience: Senior Developer @ CloudScale Inc (2024-Present). Led React microfrontend migration, optimized API latency by 35%, and mentored junior engineers.",
+        "Experience: Software Engineer @ WebFlow Dynamics (2022-2024). Designed WebSocket dashboards, built Express REST APIs for 50k+ daily active users.",
+        "Skills: React, TypeScript, Node.js, Express, System Design, CI/CD, Cloud Infrastructure.",
+        "Education: B.S. Computer Science from UC Berkeley (2018-2022)"
+      ],
+      "ownerEmail": "elamathi902@gmail.com",
+      "status": "ready"
+    },
+    {
+      "id": "doc-sample-pm",
+      "name": "Sophia_Chen_PM.pdf",
+      "size": "189 KB",
+      "category": "Product Management",
+      "tags": [
+        "Agile",
+        "Product Strategy",
+        "User Research",
+        "Metrics"
+      ],
+      "uploadedAt": "2026-07-03T14:30:00Z",
+      "extractedText": "SOPHIA CHEN\nProduct Manager\nEmail: sophia.chen@example.com\n\nSUMMARY\nDynamic Product Manager with 3 years of experience leading cross-functional teams to launch consumer-facing software applications. Data-driven decision maker specializing in user growth, mobile UI, and analytics.\n\nEXPERIENCE\nProduct Manager @ FinTech Growth (2023-Present)\n- Owned product roadmap for mobile onboarding experience, increasing sign-ups by 22%.\n- Collaborated with 8 engineers and 2 UX designers using Agile methodology.\n- Conducted 50+ user interviews to identify high-impact customer pain points.\n\nAssociate Product Manager @ ShopEasy App (2021-2023)\n- Defined requirements for customer checkout flow, decreasing cart abandonment by 12%.\n- Monitored product metrics using Mixpanel and Google Analytics.\n- Managed feature prioritization and backlog grooming sessions.\n\nEDUCATION\nB.S. Cognitive Science (Human-Computer Interaction) - Stanford University",
+      "chunks": [
+        "Sophia Chen, Product Manager, sophia.chen@example.com",
+        "Experience: Product Manager @ FinTech Growth (2023-Present). Owned product roadmap for mobile onboarding, increasing conversion by 22%. Managed Agile delivery.",
+        "Experience: Associate Product Manager @ ShopEasy App (2021-2023). Decreased checkout abandonment by 12% via Mixpanel analytics and backlog priority.",
+        "Skills: Agile, Product Strategy, Roadmap, Backlog grooming, User Research, HCI, Mixpanel.",
+        "Education: B.S. Cognitive Science (HCI) from Stanford University"
+      ],
+      "ownerEmail": "other@example.com",
+      "status": "ready"
+    }
+  ],
+  "interviews": [
+    {
+      "id": "int-sample-1",
+      "documentId": "doc-sample-se",
+      "jobTitle": "Senior Frontend Engineer",
+      "questions": [
+        "How do you design a robust state management system in a large-scale React application?",
+        "Can you describe your experience migrating systems to a microfrontend architecture?",
+        "What strategies do you employ to measure and optimize API response latencies?"
+      ],
+      "currentQuestionIndex": 3,
+      "answers": [
+        "I typically use React Context for simple state, Zustand or Redux Toolkit for complex global state, and React Query/SWR for server state caching.",
+        "At CloudScale, we sliced the UI by features, created isolated modules, and leveraged Vite Module Federation to stitch them dynamically.",
+        "We used APM tools like Datadog, added server-side caching, optimized SQL indexes, and implemented response compression."
+      ],
+      "feedbacks": [
+        {
+          "question": "How do you design a robust state management system in a large-scale React application?",
+          "userAnswer": "I typically use React Context for simple state, Zustand or Redux Toolkit for complex global state, and React Query/SWR for server state caching.",
+          "score": 92,
+          "feedback": "Excellent answer. Distinguishing between client UI state and server state is a modern best practice. Mentioning specific tools like Zustand and React Query shows actual production experience."
+        },
+        {
+          "question": "Can you describe your experience migrating systems to a microfrontend architecture?",
+          "userAnswer": "At CloudScale, we sliced the UI by features, created isolated modules, and leveraged Vite Module Federation to stitch them dynamically.",
+          "score": 88,
+          "feedback": "Strong response directly mapping to your resume experience. Specifying Vite Module Federation is a highly relevant technical detail."
+        },
+        {
+          "question": "What strategies do you employ to measure and optimize API response latencies?",
+          "userAnswer": "We used APM tools like Datadog, added server-side caching, optimized SQL indexes, and implemented response compression.",
+          "score": 90,
+          "feedback": "Great breadth of optimization strategies covering monitoring (Datadog), caching, DB layer (indexes), and network transport (compression)."
+        }
+      ],
+      "finalScore": 90,
+      "finalSummary": "Alex showed excellent mastery of full-stack and frontend concepts, particularly around state boundaries, modern build tools (Vite Module Federation), and comprehensive performance optimization across the client and database layers.",
+      "status": "completed",
+      "date": "2026-07-05T16:00:00Z"
+    }
+  ]
+}

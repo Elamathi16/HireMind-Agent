@@ -1,0 +1,6 @@
+{
+  "name": "AI Resume and Mock Interview Agent",
+  "description": "An interactive chatbot and interview simulation platform enabling resume text analysis, role-based document access, robust tagging, and custom AI mock interviews with automated feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
